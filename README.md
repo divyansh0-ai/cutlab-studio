@@ -18,7 +18,7 @@ The web novel site for Cutlab Studio, built to go live at **cutlabsstudio.com**.
 
 ## Do it in this order
 
-1. `docs/1-PUT-IT-ONLINE.md`: push to GitHub, turn on Pages.
+1. `docs/1-PUT-IT-ONLINE.md` (public repo, GitHub Pages) or `docs/1b-HOST-WITH-A-PRIVATE-REPO.md` (private repo, Netlify or Cloudflare Pages).
 2. `docs/2-CONNECT-GODADDY-DOMAIN.md`: DNS records for cutlabsstudio.com.
 3. `docs/3-ANALYTICS-AND-ADSENSE.md`: Analytics now, AdSense once you have real chapters up.
 4. `docs/4-HOW-TO-POST-CHAPTERS.md`: add chapters and stories.

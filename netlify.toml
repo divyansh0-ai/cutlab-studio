@@ -1,0 +1,7 @@
+# Netlify reads this file: it builds the site with Node and serves the dist folder.
+[build]
+  command = "node build.mjs && node tools/check-links.mjs dist"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
