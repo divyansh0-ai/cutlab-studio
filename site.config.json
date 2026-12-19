@@ -1,0 +1,16 @@
+{
+  "name": "Cutlab Studio",
+  "tagline": "Dark progression fantasy, told one cut at a time.",
+  "description": "Cutlab Studio publishes original web novels: dark progression fantasy with systems, debts and monsters. Free to read, new chapters every week.",
+  "domain": "cutlabsstudio.com",
+  "language": "en",
+  "contactEmail": "",
+  "googleAnalyticsId": "",
+  "adsenseClientId": "",
+  "adsenseSlots": {
+    "chapterEnd": "",
+    "storyPage": ""
+  },
+  "cookieNotice": true,
+  "writersOpen": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "The Hollow Ledger",
+  "slug": "the-hollow-ledger",
+  "author": "Cutlab Studio",
+  "placeholder": true,
+  "status": "Ongoing",
+  "genres": ["Dark fantasy", "Progression", "System"],
+  "blurb": "In the drowned city of Varrow, every soul is born with a Ledger: a pane of pale light that keeps count of what you owe the world. Orrin Hale dives for the debts of the dead. The night he drowns, his Ledger empties to zero and opens a column no one has ever seen. Owed to the Hollow.",
+  "cover": { "ground": "#14202a", "ink": "#e9e2d3", "cut": "#ff4a2b" },
+  "outline": [
+    "Arc 1, The Drowned Quarter: Orrin learns the dead can be collected from, and that something below the city is collecting too.",
+    "Arc 2, The Counting House: the bank that owns Varrow's debts notices a Ledger that pays out instead of taking.",
+    "Arc 3, Low Tide: the sea draws back for the first time in a century, and the Hollow comes up to settle its account."
+  ]
+}
